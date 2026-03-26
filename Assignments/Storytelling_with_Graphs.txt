@@ -1,0 +1,57 @@
+Assignment (28/02/2026)
+Assignment Name: Storytelling with Graphs
+
+Description:
+Create bar chart, pie chart, histogram and write a short data story explaining trends.
+
+--------------------------------------------------
+
+Python Code:
+
+import matplotlib.pyplot as plt
+
+students = ["A", "B", "C", "D", "E"]
+marks = [85, 90, 78, 88, 76]
+
+# Bar Chart
+plt.bar(students, marks)
+plt.title("Student Marks - Bar Chart")
+plt.xlabel("Students")
+plt.ylabel("Marks")
+plt.show()
+
+# Pie Chart
+plt.pie(marks, labels=students, autopct='%1.1f%%')
+plt.title("Marks Distribution - Pie Chart")
+plt.show()
+
+# Histogram
+plt.hist(marks, bins=5)
+plt.title("Marks Distribution - Histogram")
+plt.xlabel("Marks")
+plt.ylabel("Frequency")
+plt.show()
+
+--------------------------------------------------
+
+Data Story:
+
+The bar chart shows that student B has the highest marks and student E has the lowest.
+The pie chart shows each student’s contribution, where B has the largest share.
+The histogram shows most students scored between 75 and 90.
+Overall, the class performance is average with some high performers.
+
+--------------------------------------------------
+
+Link to KNN:
+
+KNN uses distance to find nearest data points.
+Graphs help understand data distribution before applying KNN.
+Histogram helps identify clusters in data.
+Visualization improves understanding of classification.
+
+--------------------------------------------------
+
+Conclusion:
+
+Data visualization helps in understanding patterns and trends, which is useful before applying machine learning algorithms like KNN.
